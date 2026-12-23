@@ -483,7 +483,7 @@ section{position:relative}
 .mos img:nth-child(2){object-position:50% 30%}
 @media(max-width:760px){.phead{grid-template-columns:minmax(0,1fr)}.mos{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;height:auto}.mos img{aspect-ratio:1}.mos img:first-child{grid-column:1/3;grid-row:auto;aspect-ratio:16/10}}
 .dots:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008 .014' numOctaves='4' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .2 0 0 0 .55 -.2'/%3E%3C/filter%3E%3Cfilter id='d'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='1' seed='8'/%3E%3CfeColorMatrix values='0 0 0 0 .25 0 0 0 0 .17 0 0 0 0 .1 0 0 0 -9 6.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23d)' opacity='.5'/%3E%3C/svg%3E");background-size:600px 600px;opacity:.2;-webkit-mask-image:none;mask-image:none}
-.logos .lg img{mix-blend-mode:multiply}
+.logos .lg img{mix-blend-mode:normal}
 
 /* r10 */
 :root{--paper:#FBF8F2;--sand:#F8F1E7}
@@ -975,7 +975,7 @@ form .btn{min-height:48px;margin-top:6px}
   else {
     document.documentElement.classList.add('lock');
     const book = $('#book');
-    const pages = ['img/thiran/arch-live.jpg','L:img/logos/tn.png','img/work/fc-p0.jpg','L:img/logos/piramal.png','img/thiran/cm-artist.jpg','L:img/logos/bmw.png','img/work/sunnews-p0.jpg','L:img/logos/saintgobain.svg','L:img/logos/criteo.svg','img/work/augmont-onam.jpg','L:img/logos/audi.png','img/work/rico-p0.jpg','L:img/logos/idp.svg','img/work/criteo-p1.jpg','L:img/logos/grundfos.png','img/thiran/ball-pit.jpg','L:img/logos/filmcompanion.png','img/work/pmi-p0.jpg','L:img/logos/insta360.png','L:img/logos/augmont.png','img/work/shrus-p1.jpg','Y'];
+    const pages = ['img/thiran/arch-live.jpg','L:img/logos/tn.png','img/work/fc-p0.jpg','L:img/logos/piramal.png','img/thiran/cm-artist.jpg','L:img/logos/bmw.png','img/work/sunnews-p0.jpg','L:img/logos/saintgobain.svg','L:img/logos/naukri.png','img/work/augmont-onam.jpg','L:img/logos/audi.png','img/work/rico-p0.jpg','L:img/logos/idp.svg','img/work/grundfos-p1.jpg','L:img/logos/grundfos.png','img/thiran/ball-pit.jpg','L:img/logos/filmcompanion.png','img/work/pmi-p0.jpg','L:img/logos/insta360.png','L:img/logos/augmont.png','img/work/shrus-p1.jpg','Y'];
     pages.pop();
     let n = 0, gap = 190, run = true;
     const flip = () => {
@@ -1040,7 +1040,6 @@ form .btn{min-height:48px;margin-top:6px}
     {t:'Product first', c:'Grundfos', s:CC, img:'img/work/grundfos-cover.jpg', pics:['img/work/grundfos-p0.jpg','img/work/grundfos-p1.jpg'], d:'Social and ads where the pump is the hero.', facts:[['What we delivered','Social and ad design']]},
     {t:'Vetrotech', c:'Saint-Gobain', s:DS, img:'img/work/vetrotech-cover.jpg', pics:['img/work/vetrotech-p0.jpg'], d:'Fire-rated glass, one feature and one icon at a time.', facts:[['What we delivered','Social design, icon system']]},
     {t:'A little more gold this festive season', c:'Augmont Gold', s:CC, img:'img/work/augmont-cover.jpg', pics:['img/work/augmont-onam.jpg','img/work/augmont-p0.jpg','img/work/augmont-p1.jpg'], d:'A festive campaign for Onam and Diwali, exploring the place of gold in Indian celebrations, gifting and tradition.', facts:[['What we delivered','Key visuals, adaptations']]},
-    {t:'Launch ads', c:'Criteo', s:CC, img:'img/work/criteo-cover.jpg', pics:['img/work/criteo-p0.jpg','img/work/criteo-p1.jpg'], d:'One phone launch, 17 sizes, the same reading order in each.', facts:[['What we delivered','Ad design, resize system']]},
     {t:'A season of events', c:'PMI San Francisco Bay Area', s:CC, img:'img/work/pmi-cover.jpg', pics:['img/work/pmi-p0.jpg'], d:'Launches, registrations and speakers in one purple language.', facts:[['What we delivered','Campaign design, social templates']]},
     {t:'Store launch', c:'Shrus', s:CC, img:'img/work/shrus-cover.jpg', pics:['img/work/shrus-p0.jpg','img/work/shrus-p1.jpg'], d:'A saree boutique, from teaser to grand opening.', facts:[['What we delivered','Launch campaign, retail design']]},
     {t:'A place for life’s big days', c:'Rico Banquets', s:CC, img:'img/work/rico-cover.jpg', pics:['img/work/rico-p0.jpg','img/work/rico-p1.jpg'], d:'Introducing a Chennai venue through the moments people imagine celebrating there, from intimate gatherings to bigger occasions.', facts:[['What we delivered','Campaign posters, social']]},
@@ -1055,10 +1054,10 @@ form .btn{min-height:48px;margin-top:6px}
     {t:'Posters and promotions', c:'NexSquad Digital', s:DS, ill:true, pics:['img/doodle.png'], d:'Steady digital work for a Chennai company.', q:'“Wyrl and team did amazing digital work for my company.” Derrick Christo'}
   ];
   more.unshift(...rest);
-  const DET = {'Film Companion':['fc',2],'Sun News':['sunnews',4],'IDP · Whatuni':['wuscas',4],'Research report':['seafood',4],'Augmont Gold':['augmont',4],'Rico Banquets':['rico',4],'Grundfos':['grundfos',4],'Saint-Gobain':['vetrotech',2],'Criteo':['criteo',4],'PMI San Francisco Bay Area':['pmi',2],'Shrus':['shrus',4]};
+  const DET = {'Film Companion':['fc',2],'Sun News':['sunnews',4],'IDP · Whatuni':['wuscas',4],'Research report':['seafood',4],'Augmont Gold':['augmont',4],'Rico Banquets':['rico',4],'Grundfos':['grundfos',4],'Saint-Gobain':['vetrotech',2],'PMI San Francisco Bay Area':['pmi',2],'Shrus':['shrus',4]};
   const allw = work.concat(more);
   allw.forEach(w => { const d = DET[w.c]; if (d) { w.pics = [w.img, ...w.pics.filter(x => x !== w.img)]; for (let j = 2; j < 2 + d[1]; j++) w.pics.push(`img/work/${d[0]}-d${j}.jpg`); } });
-  const TILE = {'Film Companion':'fc-d2','Sun News':'sunnews-p0','IDP · Whatuni':'wuscas-d2','Research report':'seafood-d2','Augmont Gold':'augmont-p0','Rico Banquets':'rico-d2','Grundfos':'grundfos-p0','Saint-Gobain':'vetrotech-p0','Criteo':'criteo-p0','PMI San Francisco Bay Area':'pmi-p0','Shrus':'shrus-p0'};
+  const TILE = {'Film Companion':'fc-d2','Sun News':'sunnews-p0','IDP · Whatuni':'wuscas-d2','Research report':'seafood-d2','Augmont Gold':'augmont-p0','Rico Banquets':'rico-d2','Grundfos':'grundfos-p0','Saint-Gobain':'vetrotech-p0','PMI San Francisco Bay Area':'pmi-p0','Shrus':'shrus-p0'};
   allw.forEach(w => { const t = TILE[w.c]; w.pics = w.pics.filter(x => !/-cover\.jpg$/.test(x) || /tnt-cover/.test(x)); if (t) { w.img = `img/work/${t}.jpg`; w.pics = [w.img, ...w.pics.filter(x => x !== w.img)]; } });
   allw[0].pics = ['cm-artist','arch-live','logos','signage','sensory-zone','cm-girl','ball-pit','pottery'].map(x => `img/thiran/${x}.jpg`);
   const all = allw;
@@ -1122,7 +1121,7 @@ form .btn{min-height:48px;margin-top:6px}
   const G = [
     ['Government and institutions', [L('Government of Tamil Nadu','tn.png'), L('IDP','idp.svg'), L('IELTS','ielts.svg'), L('PMI','pmi.png'), L('GS1 India','gs1.png')], [L('Tamil Nadu Tourism'), L('Nehru Fellowship'), L('Startup Policy Forum'), L('I-PAC')]],
     ['Media and entertainment', [L('Film Companion','filmcompanion.png'), L('Delhi International Fashion Week','difw.png')], [L('Sun News'), L('Vogue India'), L('FuelFest'), L('Open Fire Food Festival')]],
-    ['Brands and businesses', [L('Piramal Finance','piramal.png'), L('Saint-Gobain','saintgobain.svg'), L('Grundfos','grundfos.png'), L('Criteo','criteo.svg'), L('BMW','bmw.png'), L('Audi','audi.png'), L('Insta360','insta360.png'), L('Augmont Gold','augmont.png'), L('Naukri','naukri.png')], [L('Hotcourses Abroad','hotcourses.svg'), L('DLF Golf Academy','dlfgolf.png'), L('Knowext','knowext.png'), L('Urban Sprouts','urbansprouts.png'), L('La Polo','lapolo.png'), L('MedLinks','medlinks.png'), L('Wild vitamin drink','wild.png'), L('Rico Banquets','rico.png'), L('JK Tyre'), L('Shrus'), L('NexSquad Digital'), L('Culligan Middle East'), L('No More Bottles')]]
+    ['Brands and businesses', [L('Piramal Finance','piramal.png'), L('Saint-Gobain','saintgobain.svg'), L('Grundfos','grundfos.png'), L('BMW','bmw.png'), L('Audi','audi.png'), L('Insta360','insta360.png'), L('Augmont Gold','augmont.png'), L('Naukri','naukri.png')], [L('Hotcourses Abroad','hotcourses.svg'), L('DLF Golf Academy','dlfgolf.png'), L('Knowext','knowext.png'), L('Urban Sprouts','urbansprouts.png'), L('La Polo','lapolo.png'), L('MedLinks','medlinks.png'), L('Wild vitamin drink','wild.png'), L('Rico Banquets','rico.png'), L('JK Tyre'), L('Shrus'), L('NexSquad Digital'), L('Culligan Middle East'), L('No More Bottles')]]
   ];
   const lg = (x, m) => x.f ? `<div class="lg${m}"><img src="img/logos/${x.f}" alt="${x.n}" loading="lazy"></div>` : `<div class="lg word${m}"><b>${x.n}</b></div>`;
   const imgs = G.flatMap(g => g[1].concat(g[2])).filter(x => x.f), words = G.flatMap(g => g[1].concat(g[2])).filter(x => !x.f);
@@ -1174,6 +1173,5 @@ form .btn{min-height:48px;margin-top:6px}
   st.addEventListener('pointerup', drop); st.addEventListener('pointercancel', drop);
 }
 </script>
-
 </body>
 </html>
